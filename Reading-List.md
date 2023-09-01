@@ -28,3 +28,10 @@ The stuff below are very important for our success in this year's competition. I
 
 1. [ROS 2 Navigation](https://navigation.ros.org/index.html) for pathfinding
 2. [Pozyx Tutorial 1](https://docs.pozyx.io/creator/tutorial-1-ready-to-range-python) for localization (like a GPS, but without using GPS satellites)
+
+# Minor Reading List
+
+The stuff below is less important, but good to know
+
+1. [Markdown Guide](https://www.markdownguide.org/). Markdown is used for writing pages like these and is super simple
+6. [Local Gitignore](https://stackoverflow.com/questions/49305201/gitignore-only-on-local). You should use this so as not to push files to the repository that you think other people don't need. Ordinarily, people would modify the `.gitignore`, but I don't want you to do that
