@@ -14,6 +14,9 @@ We use Python with the ROS2 library, which is not a simple library. Please read 
 
 While most people can learn Python, or already know it decently well, not many have used it to this extent. ROS 2 has a strong sense of organization, and all scripts are organized into packages and modules. If you are unfamiliar with this concept, start with this [guide on Python Modules](https://realpython.com/python-modules-packages/).
 
+## Competition Guidebook
+NASA has a lengthy and comprehensive guide book for this competition. It contains exact(ish) details on what we can and cannot do, and how exactly we will be graded. Do keep in mind that this competition is far more than just a robotics competition. Details on outreach, systems engineering, etc. are included. [Here is a link to the latest version.](https://www.nasa.gov/sites/default/files/atoms/files/00_guidebook_2023_ver._0.3_tm.pdf)
+
 ## Writing Documentation
 
 It is not a strict requirement, but I do greatly appreciate if you wrote documentation for code that you wrote, especially if some of the code is not yours (which is fine). This is a good [guide for writing documentation](https://realpython.com/documenting-python-code/).
@@ -24,7 +27,7 @@ If you know how to write good unit tests, please do so. If not, don't worry too 
 
 # Advanced Reading List
 
-The stuff below are very important for our success in this year's competition. If you can understand them, *please let me know*. This is literally top-3 level stuff.
+The stuff below are very important for our success in this year's competition. If you can understand them, *please let me know*. This is literally top-3 university level stuff.
 
 1. [ROS 2 Navigation](https://navigation.ros.org/index.html) for pathfinding
 2. [Pozyx Tutorial 1](https://docs.pozyx.io/creator/tutorial-1-ready-to-range-python) for localization (like a GPS, but without using GPS satellites)
