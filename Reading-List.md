@@ -31,6 +31,7 @@ The stuff below are very important for our success in this year's competition. I
 
 1. [ROS 2 Navigation](https://navigation.ros.org/index.html) for pathfinding
 2. [Pozyx Tutorial 1](https://docs.pozyx.io/creator/tutorial-1-ready-to-range-python) for localization (like a GPS, but without using GPS satellites)
+3. [RealSense](https://dev.intelrealsense.com/docs/ros-wrapper) cameras that we use for identifying obstacles
 
 # Minor Reading List
 
