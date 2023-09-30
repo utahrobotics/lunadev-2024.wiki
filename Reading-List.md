@@ -15,7 +15,7 @@ We use Python with the ROS2 library, which is not a simple library. Please read 
 While most people can learn Python, or already know it decently well, not many have used it to this extent. ROS 2 has a strong sense of organization, and all scripts are organized into packages and modules. If you are unfamiliar with this concept, start with this [guide on Python Modules](https://realpython.com/python-modules-packages/).
 
 ## Competition Guidebook
-NASA has a lengthy and comprehensive guide book for this competition. It contains exact(ish) details on what we can and cannot do, and how exactly we will be graded. Do keep in mind that this competition is far more than just a robotics competition. Details on outreach, systems engineering, etc. are included. [Here is a link to the latest version.](https://www.nasa.gov/sites/default/files/atoms/files/00_guidebook_2023_ver._0.3_tm.pdf)
+NASA has a lengthy and comprehensive guide book for this competition. It contains exact(ish) details on what we can and cannot do, and how exactly we will be graded. Do keep in mind that this competition is far more than just a robotics competition. Details on outreach, systems engineering, etc. are included. [Here is a link to the latest version.](https://www.nasa.gov/wp-content/uploads/2023/09/a-lunabotics-2024-guidebook-draft-ver-2.0-09.12.2023.pdf)
 
 ## Writing Documentation
 
