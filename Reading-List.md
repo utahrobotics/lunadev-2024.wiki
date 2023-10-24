@@ -32,6 +32,7 @@ The stuff below are very important for our success in this year's competition. I
 1. [ROS 2 Navigation](https://navigation.ros.org/index.html) for pathfinding
 2. [Kalman Filters](https://github.com/rlabbe/Kalman-and-Bayesian-Filters-in-Python) very widely used algorithm for filtering sensor data
 3. [RealSense](https://dev.intelrealsense.com/docs/ros-wrapper) cameras that we use for identifying obstacles
+4. [YOLOX](https://github.com/Ar-Ray-code/YOLOX-ROS), a robust library for identifying and tagging objects
 
 # Minor Reading List
 
