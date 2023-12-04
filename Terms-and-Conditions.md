@@ -34,7 +34,7 @@ This will only be used for security purposes and not to gauge your performance
 An unprivileged action is any action that can be ran on a Docker container without privileged access. To test if an action is unprivileged on the team's DevContainer, you can remove the `privileged: true` line from `lunadev/compose.yaml` and perform the action. The action is privileged if and only if the action fails to run due to a lack of permissions or lack of access to a privileged resource.
 
 ## I will take responsibility for any code that is ran under my name on Lunaserver
-This includes code ran by someone who is using your credentials without your consent.
+This includes code ran by someone who is using your credentials with or without your consent.
 
 ## Consequence
 The choice of corrective action that a member must perform is ultimately at the discretion of the current Software Team Lead. However, it will be affected by the following circumstances: If the misconduct was accidental or intentional; If the misconduct occurred in close proximity to or during an important event or deadline; How much work needs to be done to correct the misconduct. After considering all of these circumstances, if the misconduct was minor, you may be left with just a warning. Otherwise, you may face a temporary suspension from Lunaserver, a permanent suspension from Lunaserver, or permanent suspension from contributing to the Software Team.
