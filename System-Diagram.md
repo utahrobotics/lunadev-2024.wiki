@@ -1,4 +1,4 @@
-![lunabot](https://github.com/utahrobotics/lunadev-2024/assets/38180553/77ee9f0c-194c-4535-bbcd-6cacb4baf97b)
+![lunabot](https://github.com/utahrobotics/lunadev-2024/assets/38180553/aee2934b-bb6f-4e64-ac54-fda76c030a7e)
 
 # Legend
 1. Clouds - Ideas that have not been thoroughly designed due to lack of direction or strong dependence on information that will appear some time in the future.
