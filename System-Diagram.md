@@ -3,7 +3,7 @@
 # Legend
 1. Clouds - Ideas that have not been thoroughly designed due to lack of direction or strong dependence on information that will appear some time in the future.
 2. Hexagons - References/Connections to physical components where a direct software representation does not exist. There is an actual camera node but there is not a wheels node. We use a generic serial node to communicate with the wheels, so that component is a hexagon.
-3. Dashed line - A wireless connection. Label indicates communication protocol
+3. Dashed line - A wireless connection. Label indicates communication protocol.
 4. (Transformed) - An diagram-only attribute for published messages that indicate that the actual message published has been transformed into the type displayed on the diagram. Apriltag Detectors actually output a `PoseObservation` struct that is transformed into just an `Isometry` before being fed to `Localizer`.
 5. [*type*] - An array of some type. `[Point3]` is an array of 3-dimensional points.
 
